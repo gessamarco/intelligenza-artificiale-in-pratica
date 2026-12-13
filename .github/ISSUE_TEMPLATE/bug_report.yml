@@ -1,0 +1,23 @@
+name: Segnala un problema
+description: Quiz, accesso, installazione o funzionamento del corso
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Cosa hai osservato?
+      description: Indica versione o commit, lezione o indirizzo della pagina e dispositivo utilizzato.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Come si ripete?
+      description: Elenca i passaggi usando un profilo fittizio. Mantieni privati codici, email, numeri di telefono e database.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Quale risultato ti aspettavi?
+    validations:
+      required: true

@@ -1,0 +1,16 @@
+name: Proponi un miglioramento
+description: Materiali didattici, accessibilità, installazione o manutenzione
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Chi incontra il problema e in quale situazione?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Quale miglioramento proponi?
+      description: Indica come si potrebbe verificare che la modifica funzioni.
+    validations:
+      required: true
