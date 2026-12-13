@@ -1,0 +1,33 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      APP_ORIGIN: "https://${COURSE_DOMAIN:?Imposta COURSE_DOMAIN nel file .env}"
+    volumes:
+      - course_data:/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/api/account').then(response => { if (!response.ok) process.exit(1); }).catch(() => process.exit(1))"]
+      interval: 20s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+  proxy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      COURSE_DOMAIN: "${COURSE_DOMAIN:?Imposta COURSE_DOMAIN nel file .env}"
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+volumes:
+  course_data:
+  caddy_data:
+  caddy_config:
