@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Corso in italiano con 12 lezioni illustrate, verifiche e test finale. Accesso libero e profilo personale facoltativo.">
+  <meta name="theme-color" content="#fbf5eb">
+  <title>Intelligenza artificiale in pratica</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#programma">Vai al programma</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#inizio" aria-label="Intelligenza artificiale in pratica, inizio"><span class="brand-mark" aria-hidden="true">IA</span><span>IA <strong>in pratica</strong></span></a>
+      <nav class="site-nav" aria-label="Navigazione del corso">
+        <a href="#programma">Programma</a>
+        <a href="#test-finale">Test finale</a>
+      </nav>
+      <div class="header-links"><a class="header-progress" href="#progressi"><span>Progressi</span><strong id="header-count">0/12</strong></a><button class="btn secondary account-open" type="button" id="open-account">Accedi</button></div>
+    </div>
+  </header>
+  <main id="inizio">
+    <section class="hero shell" aria-labelledby="titolo">
+      <div class="hero-copy">
+        <p class="eyebrow">Corso introduttivo</p>
+        <h1 id="titolo">Intelligenza<br>artificiale <span>in pratica</span></h1>
+        <p class="hero-intro">Studia come funziona l’IA, come si formulano richieste e come si controllano le informazioni. Verifica ciò che hai imparato al termine di ogni lezione.</p>
+        <div class="actions">
+          <a class="btn primary" href="#lezione-01" id="start-link">Inizia il corso</a>
+          <a class="btn secondary" href="#test-finale">Vai al test finale</a>
+        </div>
+      </div>
+      <figure class="hero-art"><img src="assets/illustrazione.webp" width="520" height="378" alt="Una persona al computer, illustrazione del corso" fetchpriority="high"></figure>
+      <div class="course-facts" aria-label="Informazioni sul corso">
+        <span><strong>12</strong> lezioni</span>
+        <span><strong>36</strong> domande di verifica</span>
+        <span><strong>12</strong> domande nel test finale</span>
+        <span>Accesso libero</span>
+      </div>
+    </section>
+    <section class="course shell" id="programma" tabindex="-1" aria-labelledby="program-title">
+      <div class="section-heading">
+        <h2 id="program-title">Programma</h2>
+      </div>
+      <div class="course-grid">
+        <aside class="syllabus" aria-label="Indice e progressi">
+          <div class="progress-panel" id="progressi" tabindex="-1">
+            <div class="progress-title"><strong>Il tuo percorso</strong><span id="side-count">0 di 12</span></div>
+            <progress id="progress" max="12" value="0" aria-label="Verifiche di lezione completate"></progress>
+            <p id="visited-note" class="visited-note">0 lezioni aperte</p><p id="progress-note">Puoi seguire il corso come ospite. Accedi per ritrovare i progressi anche su altri dispositivi.</p><p id="sync-status" class="sync-status" role="status"></p><button class="sync-retry" id="sync-retry" type="button" hidden>Riprova il salvataggio</button>
+          </div>
+          <details class="lesson-menu" open>
+            <summary>Indice delle lezioni</summary>
+            <nav id="lesson-nav" aria-label="Seleziona una lezione"></nav>
+          </details>
+          <a class="final-link" href="#test-finale">Test finale <span id="final-best"></span></a>
+        </aside>
+        <article class="stage" id="area-studio" aria-labelledby="lesson-title">
+          <header class="stage-header">
+            <p class="eyebrow" id="lesson-meta">Lezione 01 / 12</p>
+            <h3 id="lesson-title" tabindex="-1">Che cos’è l’IA</h3>
+            <p id="lesson-objective"></p>
+          </header>
+          <div id="view-switch"></div>
+          <section class="panel" id="lesson-panel" aria-label="Contenuto della lezione"></section>
+          <section class="panel" id="quiz-panel" aria-label="Domande e risultati del test" hidden></section>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell footer-inner"><span>Intelligenza artificiale <strong>in pratica</strong></span><a href="#inizio">Torna all’inizio</a></div></footer>
+  <dialog id="account-dialog" aria-labelledby="account-title">
+  <div class="account-head"><h2 id="account-title">Area personale</h2><button class="btn secondary" type="button" id="close-account">Chiudi</button></div>
+  <div id="account-forms">
+    <div class="account-tabs" role="group" aria-label="Accesso al corso">
+      <button type="button" id="show-login" aria-pressed="true">Accedi</button>
+      <button type="button" id="show-register" aria-pressed="false">Registrati</button>
+    </div>
+    <form id="login-form" class="account-form">
+      <p>Entra con l’email e il codice personale ricevuto alla registrazione. Puoi usarli anche su un altro dispositivo.</p>
+      <label>Email <input name="email" type="email" autocomplete="username" maxlength="254" required></label>
+      <label>Codice personale <input name="code" type="password" autocomplete="current-password" maxlength="40" autocapitalize="characters" spellcheck="false" required></label>
+      <button class="btn primary" type="submit">Accedi al corso</button>
+    </form>
+    <form id="register-form" class="account-form" hidden>
+      <p>Inserisci i tuoi dati. Alla fine apparirà il codice da conservare per i prossimi accessi.</p>
+      <div class="name-fields">
+        <label>Nome <input name="firstName" autocomplete="given-name" maxlength="80" required></label>
+        <label>Cognome <input name="lastName" autocomplete="family-name" maxlength="80" required></label>
+      </div>
+      <label>Telefono <input name="phone" type="tel" autocomplete="tel" maxlength="38" required></label>
+      <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <p class="form-note">I dati sono associati al tuo profilo e ai progressi del corso. Il codice viene mostrato qui, una sola volta.</p>
+      <button class="btn primary" type="submit">Crea il mio profilo</button>
+    </form>
+  </div>
+  <section id="code-panel" class="account-form" aria-labelledby="code-title" hidden>
+    <h3 id="code-title">Conserva il tuo codice personale</h3>
+    <p>Usalo insieme all’email per accedere anche da un altro dispositivo. Copialo e tienilo in un posto sicuro.</p>
+    <output id="access-code"></output>
+    <div class="actions">
+      <button id="copy-code" class="btn secondary" type="button">Copia il codice</button>
+      <button id="finish-register" class="btn primary" type="button">Ho salvato il codice</button>
+    </div>
+  </section>
+  <section id="signed-in-panel" class="account-form" aria-labelledby="signed-in-name" hidden>
+    <h3 id="signed-in-name"></h3>
+    <p>Le lezioni aperte, le risposte durante i test e i risultati vengono salvati nel tuo profilo.</p>
+    <div class="actions">
+      <button id="account-progress" class="btn primary" type="button">Vedi i progressi</button>
+      <button id="sign-out" class="btn secondary" type="button">Esci</button>
+    </div>
+  </section>
+  <p id="account-message" class="account-message" role="status" aria-live="polite"></p>
+</dialog>
+  <noscript><p class="noscript">Attiva JavaScript per leggere le lezioni, rispondere ai test e conservare i progressi.</p></noscript>
+</body>
+</html>
