@@ -8,6 +8,18 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "start": "node scripts/build.mjs && node scripts/serve.mjs",
-    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "test": "node scripts/build.mjs && node --test"
+  },
+  "version": "0.1.0",
+  "description": "Corso web in italiano con lezioni, verifiche e progressi persistenti.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gessamarco/intelligenza-artificiale-in-pratica.git"
+  },
+  "homepage": "https://ia-in-pratica-marco-gessa.lavoro-gessa.chatgpt.site",
+  "bugs": {
+    "url": "https://github.com/gessamarco/intelligenza-artificiale-in-pratica/issues"
   }
 }

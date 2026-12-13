@@ -1,6 +1,10 @@
 # Intelligenza artificiale in pratica
 
-Questo pacchetto contiene il corso con 12 lezioni illustrate, le verifiche, la registrazione e il database SQLite. Il sito può essere installato sul dominio principale o su un sottodominio. Le lezioni si aprono anche come ospite. Il profilo personale si usa con email e codice, senza accesso a ChatGPT.
+Corso web in italiano per scuole, associazioni, biblioteche e formatori che vogliono offrire un’introduzione pratica all’intelligenza artificiale. Le lezioni e i quiz si possono usare come ospite. Il profilo facoltativo conserva l’avanzamento. Il progetto è installabile su un dominio proprio con Node.js e SQLite.
+
+[Corso online](https://ia-in-pratica-marco-gessa.lavoro-gessa.chatgpt.site) · [Contribuisci](CONTRIBUTING.md) · [Roadmap](docs/ROADMAP.md) · [Registro delle modifiche](CHANGELOG.md)
+
+[![Test del corso](https://github.com/gessamarco/intelligenza-artificiale-in-pratica/actions/workflows/ci.yml/badge.svg)](https://github.com/gessamarco/intelligenza-artificiale-in-pratica/actions/workflows/ci.yml)
 
 ## Contenuti del corso
 
@@ -8,8 +12,6 @@ Questo pacchetto contiene il corso con 12 lezioni illustrate, le verifiche, la r
 - **36 illustrazioni** accanto alle spiegazioni.
 - **36 domande di verifica** e **12 domande nel test finale**, con punteggio e correzione.
 - **Area personale facoltativa** per ritrovare le lezioni aperte, riprendere una verifica e rivedere i risultati.
-
-[Apri il corso online](https://ia-in-pratica-marco-gessa.lavoro-gessa.chatgpt.site)
 
 ## Avvio rapido
 
@@ -69,3 +71,18 @@ Il browser carica i contenuti da **web/**. Il server esegue le verifiche di acce
 | drizzle/ | Schema iniziale del database |
 | scripts/ | Compilazione e server Node.js |
 | compose.yaml e Caddyfile | Configurazione per un dominio con Docker e HTTPS |
+
+## Verifiche e contributi
+
+Esegui `npm test` dalla radice del progetto. La suite controlla l’accesso come ospite, le 36 immagini delle lezioni, il salvataggio dopo un riavvio e la separazione dei progressi tra profili. La verifica automatica su GitHub usa Node.js 22 e 24.
+
+Per proporre modifiche, leggi la [guida ai contributi](CONTRIBUTING.md) e consulta la [roadmap](docs/ROADMAP.md). Per le segnalazioni riservate, consulta la [guida di sicurezza](SECURITY.md).
+
+## Licenze
+
+- Codice e documentazione tecnica con [licenza MIT](LICENSE).
+- Testi didattici, quiz e illustrazioni originali con [licenza CC BY 4.0](LICENSE-CONTENT.md).
+
+## English overview
+
+An Italian-language, self-hostable AI literacy course with 12 lessons, 48 quiz questions and optional learner profiles. The course can run on a custom domain with Node.js, SQLite and Docker. Run `npm start` to open it locally or `npm test` to validate the core flows. Contributions to accessibility, course corrections and deployment documentation are welcome.
